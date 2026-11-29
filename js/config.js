@@ -17,7 +17,7 @@ window.FD_CONFIG = {
   goatcounter: "ravifitness",
 
   // Festive banner at the top of every page (inclusive local dates). null = off.
-  festive: { id: "thanksgiving-2026", start: "2026-11-23", end: "2026-11-30" },
+  festive: { id: "thanksgiving-2026", start: "2026-11-23", end: "2026-11-29" },
 
   // Your sheet (used for the "Open sheet" link only)
   sheetUrl: "https://docs.google.com/spreadsheets/d/1MLtoN2pkTAJv7D6osOBqUXlF9D48U0sztjvwiLI9e3Q/edit",
