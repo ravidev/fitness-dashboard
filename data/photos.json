@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-01",
+  "sport": "Bike",
+  "src": "photos/2026-12-01-ride-1.jpg",
+  "strava": "https://www.strava.com/activities/21194611179"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Bike",
+  "src": "photos/2026-12-01-ride-2.jpg",
+  "strava": "https://www.strava.com/activities/21194611179"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Bike",
+  "src": "photos/2026-12-01-ride-3.jpg",
+  "strava": "https://www.strava.com/activities/21194611179"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Bike",
+  "src": "photos/2026-12-01-ride-4.jpg",
+  "strava": "https://www.strava.com/activities/21194611179"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Bike",
+  "src": "photos/2026-12-01-ride-5.jpg",
+  "strava": "https://www.strava.com/activities/21194611179"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Bike",
+  "src": "photos/2026-12-01-ride-6.jpg",
+  "strava": "https://www.strava.com/activities/21194611179"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Bike",
+  "src": "photos/2026-12-01-ride-7.jpg",
+  "strava": "https://www.strava.com/activities/21194611179"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Strength",
+  "src": "photos/2026-12-01-strength-1.jpg",
+  "strava": "https://www.strava.com/activities/21197467837"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Strength",
+  "src": "photos/2026-12-01-strength-2.jpg",
+  "strava": "https://www.strava.com/activities/21197467837"
+ },
+ {
+  "date": "2026-12-01",
+  "sport": "Strength",
+  "src": "photos/2026-12-01-strength-3.jpg",
+  "strava": "https://www.strava.com/activities/21197467837"
+ },
+ {
   "date": "2026-11-22",
   "sport": "Bike",
   "src": "photos/2026-11-22-ride-1.jpg"
