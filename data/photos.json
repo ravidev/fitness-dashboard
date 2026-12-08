@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-07",
+  "sport": "Strength",
+  "src": "photos/2026-12-07-hiit-1.jpg",
+  "strava": "https://www.strava.com/activities/21265727207"
+ },
+ {
   "date": "2026-12-06",
   "sport": "Swim",
   "src": "photos/2026-12-06-swim-1.jpg",
