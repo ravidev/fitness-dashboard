@@ -1,4 +1,5 @@
 Date,Bedtime (PT),Wake Time (PT),Sleep,Deep (min),Light (min),REM (min),Awake (min),Score,Score Label,Overnight HRV (ms),Afternoon Nap,Total Sleep,Nap-Adjusted Score,Nap-Adjusted Label,See notes below table ↓
+2026-12-10,12:30 AM,7:34 AM,5h 43m,104,198,41,81,61,FAIR,34,0,5h 43m,61,FAIR,
 2026-12-09,11:21 PM,5:01 AM,5h 08m,90,168,50,32,65,FAIR,30,0,5h 08m,65,FAIR,
 2026-12-08,11:51 PM,5:55 AM,5h 29m,96,199,34,35,65,FAIR,35,0,5h 29m,65,FAIR,
 2026-12-07,12:14 AM,≈8:00 AM (approx.),7h 13m,n/a,n/a,n/a,n/a,n/a,n/a,n/a,,7h 13m,n/a,n/a,Apple Watch (Garmin missing this night); wake time approximate
