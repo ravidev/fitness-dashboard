@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-11",
+  "sport": "Swim",
+  "src": "photos/2026-12-11-swim-1.jpg",
+  "strava": "https://www.strava.com/activities/21309297976"
+ },
+ {
+  "date": "2026-12-11",
+  "sport": "Swim",
+  "src": "photos/2026-12-11-swim-2.jpg",
+  "strava": "https://www.strava.com/activities/21309297976"
+ },
+ {
   "date": "2026-12-09",
   "sport": "Swim",
   "src": "photos/2026-12-09-swim-1.jpg",
