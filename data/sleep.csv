@@ -3,7 +3,7 @@ Date,Bedtime (PT),Wake Time (PT),Sleep,Deep (min),Light (min),REM (min),Awake (m
 2026-12-10,12:30 AM,7:34 AM,5h 43m,104,198,41,81,61,FAIR,34,0,5h 43m,61,FAIR,
 2026-12-09,11:21 PM,5:01 AM,5h 08m,90,168,50,32,65,FAIR,30,0,5h 08m,65,FAIR,
 2026-12-08,11:51 PM,5:55 AM,5h 29m,96,199,34,35,65,FAIR,35,0,5h 29m,65,FAIR,
-2026-12-07,12:14 AM,8:00 AM,7h 13m,n/a,n/a,n/a,n/a,n/a,n/a,n/a,,7h 13m,n/a,n/a,Apple Watch (Garmin missing this night); wake time approximate
+2026-12-07,12:14 AM,8:00 AM,7h 13m,,,n/a,n/a,n/a,n/a,n/a,,7h 13m,n/a,n/a,Apple Watch (Garmin missing this night); wake time approximate
 2026-12-06,1:04 AM,6:09 AM,4h 47m,107,154,26,18,58,POOR,30,0,4h 47m,58,POOR,
 2026-12-05,1:11 AM,5:46 AM,4h 28m,60,151,57,7,57,POOR,27,0,4h 28m,57,POOR,
 2026-12-04,12:45 AM,7:40 AM,6h 21m,88,256,37,34,72,FAIR,32,0,6h 21m,72,FAIR,
