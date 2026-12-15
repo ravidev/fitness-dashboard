@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-15",
+  "sport": "Bike",
+  "src": "photos/2026-12-15-ride-1.jpg",
+  "strava": "https://www.strava.com/activities/21359449732"
+ },
+ {
+  "date": "2026-12-15",
+  "sport": "Bike",
+  "src": "photos/2026-12-15-ride-2.jpg",
+  "strava": "https://www.strava.com/activities/21359449732"
+ },
+ {
+  "date": "2026-12-15",
+  "sport": "Bike",
+  "src": "photos/2026-12-15-ride-3.jpg",
+  "strava": "https://www.strava.com/activities/21359449732"
+ },
+ {
+  "date": "2026-12-15",
+  "sport": "Bike",
+  "src": "photos/2026-12-15-ride-4.jpg",
+  "strava": "https://www.strava.com/activities/21359449732"
+ },
+ {
+  "date": "2026-12-15",
+  "sport": "Bike",
+  "src": "photos/2026-12-15-ride-5.jpg",
+  "strava": "https://www.strava.com/activities/21359449732"
+ },
+ {
   "date": "2026-12-13",
   "sport": "Swim",
   "src": "photos/2026-12-13-swim-1.jpg",
