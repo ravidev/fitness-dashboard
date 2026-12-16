@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-15",
+  "sport": "Strength",
+  "src": "photos/2026-12-15-strength-1.jpg",
+  "strava": "https://www.strava.com/activities/21361519979"
+ },
+ {
+  "date": "2026-12-15",
   "sport": "Bike",
   "src": "photos/2026-12-15-ride-1.jpg",
   "strava": "https://www.strava.com/activities/21359449732"
