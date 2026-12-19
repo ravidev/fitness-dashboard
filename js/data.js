@@ -138,10 +138,19 @@
       out.push({
         date: cur, type, sport: sport(type), race: /^race/i.test(type),
         kcal: num(r[C.kcal]), desc: r[C.desc], min: minutes(r[C.dur]), mi: miles(r[C.dist]), hr: num(r[C.hr]),
-        estimated: /est\./i.test(r[C.kcal]), source: r[C.src],
+        estimated: /est\./i.test(r[C.kcal]), source: r[C.src], idx: out.length,
+        startMin: startMinutes(r[C.desc]),
       });
     }
-    return out.sort((a, b) => a.date.localeCompare(b.date));
+    // oldest first; same day: by start time when both rows have one, else by reversed sheet order (sheet is newest first)
+    return out.sort((a, b) => a.date.localeCompare(b.date)
+      || (a.startMin != null && b.startMin != null ? a.startMin - b.startMin : b.idx - a.idx));
+  }
+  // "start 4:07:46 PM PT" / "start 10:42 AM PT" in the description → minutes after midnight
+  function startMinutes(desc) {
+    const m = String(desc || "").match(/\bstart (\d{1,2}):(\d{2})(?::(\d{2}))? ?([AP]M)\b/i);
+    if (!m) return null;
+    return (+m[1] % 12 + (/p/i.test(m[4]) ? 12 : 0)) * 60 + +m[2] + (+m[3] || 0) / 60;
   }
 
   // Food log "Daily total" rows carry nutrition with real ISO dates; items give meal detail.
