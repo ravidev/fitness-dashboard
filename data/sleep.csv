@@ -1,5 +1,5 @@
 Date,Bedtime (PT),Wake Time (PT),Sleep,Deep (min),Light (min),REM (min),Awake (min),Score,Score Label,Overnight HRV (ms),Afternoon Nap,Total Sleep,Nap-Adjusted Score,Nap-Adjusted Label,See notes below table ↓
-2026-12-20,12:09 AM,5:09 AM,4h 58m,72,198,28,2,64,FAIR,36,0,4h 58m,64,FAIR,
+2026-12-20,12:09 AM,5:09 AM,4h 58m,72,198,28,2,64,FAIR,36,88,6h 26m,76,FAIR,
 2026-12-19,12:42 AM,5:52 AM,4h 58m,105,120,73,12,65,FAIR,27,0,4h 58m,65,FAIR,
 2026-12-18,12:53 AM,5:22 AM,4h 14m,97,97,60,15,57,POOR,35,25,4h 39m,57,POOR,
 2026-12-17,12:43 AM,8:21 AM,6h 53m,69,251,93,45,76,FAIR,40,0,6h 53m,76,FAIR,
